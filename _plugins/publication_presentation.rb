@@ -11,12 +11,14 @@ module PublicationPresentation
   ].freeze
 
   CONFERENCE_VENUES = {
+    "International Conference on Learning Representations" => "ICLR",
     "International Conference on Machine Learning" => "ICML",
     "International Conference on Artificial Intelligence and Statistics" => "AISTATS",
     "Advances in Neural Information Processing Systems" => "NeurIPS"
   }.freeze
 
   PUBLISHED_ORDER = %w[
+    arda2026attention
     cayci2026geometric
     cayci2026stochasticgaussnewton
     muller2026optimal
