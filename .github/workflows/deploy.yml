@@ -43,6 +43,8 @@ jobs:
           test -s _site/assets/pdf/semih-cayci-cv.pdf
           test -s _site/assets/css/main.css
           test -s _site/assets/img/semih-cayci.jpg
+      - name: Rename sitemap
+        run: mv _site/sitemap.xml _site/sitemap_semih.xml
       - name: Upload website
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v4
