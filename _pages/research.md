@@ -33,6 +33,10 @@ Gauss–Newton methods, Riemannian geometry, adaptive damping, and stochastic op
 - [Convergence of Gradient Descent for Recurrent Neural Networks](https://doi.org/10.1137/24M1642500)
 - [Finite-Time Analysis of Gradient Descent for Shallow Transformers](https://proceedings.mlr.press/v300/arda26a.html)
 
+### In-context learning
+
+- [A Comparative Analysis of Attention versus State-Space Models for In-Context Learning](https://arxiv.org/abs/2609.32341) — ICLR 2026
+
 <div id="reinforcement-learning"></div>
 
 ## Policy optimization for MDPs and mean-field games
