@@ -35,7 +35,7 @@ Gauss–Newton methods, Riemannian geometry, adaptive damping, and stochastic op
 
 ### In-context learning
 
-- [A Comparative Analysis of Attention versus State-Space Models for In-Context Learning](https://arxiv.org/abs/2609.32341) — ICLR 2026
+- [A Comparative Analysis of Attention versus State-Space Models for In-Context Learning](https://arxiv.org/abs/2609.32341)
 
 <div id="reinforcement-learning"></div>
 
